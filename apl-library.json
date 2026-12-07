@@ -1,0 +1,20 @@
+{
+  "name": "piyapi_memory",
+  "package": "piyapi-memory",
+  "version": "1.0.0",
+  "title": "مكتبة piyapi_memory — مكتبة piyapi_memory للغة APL للغة APL",
+  "description": "مكتبة piyapi_memory للغة APL. كلمات عربية للغة APL تلف حزمة piyapi_memory.",
+  "entry": "piyapi_memory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "piyapi-memory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "piyapi_memory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-piyapi_memory"
+}
